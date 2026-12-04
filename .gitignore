@@ -1,0 +1,9 @@
+# JANGAN PERNAH PUSH INI!
+id_ed25519
+id_rsa
+*.pem
+*.key
+.ssh/
+token.txt
+password.txt
+*.bak
